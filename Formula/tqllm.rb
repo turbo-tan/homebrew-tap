@@ -1,8 +1,8 @@
 class Tqllm < Formula
   desc "Fast exact LLM serving on Apple Silicon (tqserve on MLX)"
   homepage "https://tqllm.com"
-  url "https://github.com/turbo-tan/tqllm/archive/refs/tags/v1.9.0.tar.gz"
-  sha256 "15747ca839be438bcd6902a0c9c6408909f7e438eac415aaedfecb493bb5e563"
+  url "https://github.com/turbo-tan/tqllm/archive/refs/tags/v1.9.1.tar.gz"
+  sha256 "e038446e29de9d1f96531d72bad5e000866c0594993e7e6fdba26b882285d199"
   license "Apache-2.0"
   head "https://github.com/turbo-tan/tqllm.git", branch: "main"
 
